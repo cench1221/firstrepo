@@ -1,0 +1,2 @@
+# firstrepo
+izuchenie github
